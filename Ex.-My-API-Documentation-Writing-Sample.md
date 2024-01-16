@@ -30,3 +30,9 @@ Other:
 * View Disputes
 * Create Events
 * Create Files
+
+### Balance
+You can use the balance request to find out what's the amount available on a credit card....
+
+`GET` operation is possible only for this request!
+End-point for this operation: `{{baseUrl}}/v1/balance`
