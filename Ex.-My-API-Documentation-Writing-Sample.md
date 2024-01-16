@@ -37,7 +37,7 @@ You can use the balance request to find out what's the amount available on a cre
 `GET` operation is possible only for this request!
 End-point for this operation: `{{baseUrl}}/v1/balance`
 
-
+#### Responses
 Responses will return standard codes.
 
 Response Code `200 OK`
@@ -64,3 +64,11 @@ Response Code `200 OK`
         `}`
     `]`
 `}`
+
+Response Code `400 Bad Request`
+
+XXXXXXXXXXXX
+
+#### Parameters (Query Params in Postmas)
+
+`parameter1` - this is when you should use it; type; optional/mandatory; do we have prefixed values; enter an example...
